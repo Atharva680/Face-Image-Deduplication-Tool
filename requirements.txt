@@ -1,0 +1,11 @@
+pillow
+imagehash
+numpy
+opencv-python
+mediapipe
+face_recognition
+# Optional for more accurate detection (may require C++ build tools on Windows):
+# face_recognition
+# mediapipe
+# mtcnn
+# retinaface
